@@ -7,3 +7,5 @@ keep_vars = true
 binding = "KV"
 id = "9b87436d5be44592ab4cb2b4d63f3ba9"
 # deploy trigger 2026-12-26
+[observability]
+enabled = true
